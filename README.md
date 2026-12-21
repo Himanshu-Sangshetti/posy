@@ -3,6 +3,8 @@
 </a>
 
 <h3 align="center">Posy is a link-in-bio page that looks hand-made.</h3>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-himanshu-sangshetti-posy-156207bd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-himanshu-sangshetti-posy-156207bd)
+
 
 <p align="center">
   Pick a look, add your links, publish. Edit it yourself, or let your AI do it.<br>
